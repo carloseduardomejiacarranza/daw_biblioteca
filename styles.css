@@ -1,0 +1,36 @@
+/* ==========================================
+   ESTILOS GENERALES DE LA PÁGINA
+   ========================================== */
+
+
+body {
+  font-family: Arial;
+  background-color: lightblue;
+  margin: 20px;
+  
+  
+}
+header {
+    background-color:#163556 ;
+    color: white;
+    padding: 20px;
+}
+/* ==========================================
+   CONTENIDO PRINCIPAL
+   ========================================== */
+
+main {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+
+}
+
+/* Catálogo y formulario */
+#catalogo { display: flex; flex-wrap: wrap; gap: 12px; margin: 14px 0; }
+.libro { background: #f0f8fa; border: 1px solid #b7d7df; border-radius: 6px; padding: 12px; min-width: 150px; }
+.libro h3 { margin: 0 0 8px; }
+.libro p { margin: 0; }
+#formulario { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+input { padding: 6px; }
+button { padding: 6px 12px; cursor: pointer; }

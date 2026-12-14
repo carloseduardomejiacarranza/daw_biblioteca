@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Biblioteca Digital</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Biblioteca Digital</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Catálogo de libros</h2>
+            <input type="text" id="buscador" placeholder="Buscar libro">
+            <div id="catalogo"></div>
+        </section>
+        <section>
+            <h2>Registrar libro</h2>
+            <form id="formulario">
+                <label for="id">Identificador</label>
+                <input type="text" id="id" required>
+                <label for="titulo">Título</label>
+                <input type="text" id="titulo" required>
+                <label for="autor">Autor</label>
+                <input type="text" id="autor" required>
+                <button type="submit">Registrar</button>
+            </form>
+            <p id="contador"></p>
+        </section>
+    </main>
+    <script src="/script.js"></script>
+</body>
+</html>
