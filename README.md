@@ -155,3 +155,5 @@ Un PDF con las evidencias E01–E08 en orden, numeradas y acompañadas de una ex
 | JavaScript | `datos.Libros`, `datos.mensaje` |
 
 Si la página no se actualiza, comprueba que has abierto la carpeta de este ZIP, guarda todos los archivos y pulsa Ctrl+F5. Si el catálogo queda vacío después de escribir el submit, abre F12 → Console y revisa errores de sintaxis en todo el archivo. Si hay otro servidor en 8001, detenlo antes de iniciar el de este proyecto.
+#   d a w _ b i b l i o t e c a _ a l u m n o  
+ 
